@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+
+# Local database & temporary/generated files (optional: remove *.db if you want a sample DB)
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
